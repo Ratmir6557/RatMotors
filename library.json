@@ -1,0 +1,29 @@
+{
+  "name": "RatMotors",
+  "version": "1.0.0",
+  "description": "Arduino library for controlling DC motors using H-bridge drivers",
+  "keywords": [
+    "arduino",
+    "motor",
+    "dc-motor",
+    "pwm",
+    "h-bridge"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Ratmir6557/RatMotors.git"
+  },
+  "authors": [
+    {
+      "name": "Ratmir Tyutyunik",
+      "maintainer": true
+    }
+  ],
+  "license": "MIT",
+  "frameworks": [
+    "arduino"
+  ],
+  "platforms": [
+    "atmelavr"
+  ]
+}
